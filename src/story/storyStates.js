@@ -1,0 +1,37 @@
+export const STORY_STATES = {
+  PRELOAD: 'PRELOAD',
+  ENTRY: 'ENTRY',                // Scene 00: Final Invitation
+  ENTER_NIGHT: 'ENTER_NIGHT',    // Scene 01: Enter the Night
+  LISTENING: 'LISTENING',        // Scene 02: The Sky is Listening
+  WISHING_PLACE: 'WISHING_PLACE',// Scene 03: The Wishing Place
+  THINK_OF_WISH: 'THINK_OF_WISH',// Scene 04: Think of a Wish
+  SILENCE: 'SILENCE',            // Scene 05: The Silence
+  LOOK_UP: 'LOOK_UP',            // Scene 06: Look Up
+  FIRST_METEOR: 'FIRST_METEOR',  // Scene 07: The First Meteor
+  METEOR_SHOWER: 'METEOR_SHOWER',// Scene 08: Meteor Shower
+  SPECIAL_METEOR: 'SPECIAL_METEOR',// Scene 09: The Special Meteor
+  WISH_STAR: 'WISH_STAR',        // Scene 10: The Wish Becomes a Star
+  EMOTIONAL_MESSAGE: 'EMOTIONAL_MESSAGE', // Scene 11: Emotional Message
+  BIRTHDAY_REVEAL: 'BIRTHDAY_REVEAL',     // Scene 12: Birthday Reveal
+  FINAL_STORY: 'FINAL_STORY',    // Scene 13: Final Story Line
+  ENDING: 'ENDING'               // Scene 14: The End
+};
+
+export const SCENE_ORDER = [
+  STORY_STATES.PRELOAD,
+  STORY_STATES.ENTRY,
+  STORY_STATES.ENTER_NIGHT,
+  STORY_STATES.LISTENING,
+  STORY_STATES.WISHING_PLACE,
+  STORY_STATES.THINK_OF_WISH,
+  STORY_STATES.SILENCE,
+  STORY_STATES.LOOK_UP,
+  STORY_STATES.FIRST_METEOR,
+  STORY_STATES.METEOR_SHOWER,
+  STORY_STATES.SPECIAL_METEOR,
+  STORY_STATES.WISH_STAR,
+  STORY_STATES.EMOTIONAL_MESSAGE,
+  STORY_STATES.BIRTHDAY_REVEAL,
+  STORY_STATES.FINAL_STORY,
+  STORY_STATES.ENDING
+];
